@@ -1,14 +1,23 @@
 ## 7-9-2026
 
 Vandaag heb ik een breakdown schets gemaakt van de layout van onze squad page.
+ 3 dingen die ik heb geleerd
 
-Ik heb een schets gemaakt van een pagina met bovenaan een header. In de header staat links een titel of logo en rechts een navigatiebalk. Hiervoor kan ik de elementen <header> en <nav> gebruiken. De titel kan bijvoorbeeld een <h1> zijn.  
+1. Ik heb geleerd dat een breakdown schets helpt om de layout van een website duidelijk te plannen voordat je begint met coderen.
 
-Onder de header heb ik een sectie getekend met meerdere afbeeldingen. De afbeeldingen geef ik in HTML aan met `<img>`. De afbeeldingen staan samen in een <section>, omdat ze bij hetzelfde onderdeel van de pagina horen. Daaronder heb ik een rij met categorieën of links getekend. Dit kan ik maken met een <nav> met links, of met een lijst van knoppen.
+2. Ik heb geleerd dat een <header> het bovenste gedeelte van een pagina is. Hierin kunnen bijvoorbeeld een titel/logo en een <nav> met navigatielinks staan.
 
-In het midden van mijn pagina staat een kopje en een stuk tekst. Het kopje kan ik aangeven met <h2> en de tekst met <p>. Onderaan heb ik drie verschillende contentblokken getekend. Elk blok bevat een afbeelding en een korte beschrijving. Deze blokken kan ik <article> noemen, omdat ieder blok zelfstandig content bevat. Alle artikelen samen plaats ik in een <section>.
+3. Ik heb geleerd dat ik afbeeldingen met <img> kan aangeven, tekst met <p> en kopjes met <h1> of <h2>. Onderdelen die bij elkaar horen kan ik in een <section> plaatsen.
 
-Door de onderdelen van mijn schets duidelijk te benoemen, weet ik beter welke HTML ik moet gebruiken. Dit voorkomt dat mijn code onoverzichtelijk wordt wanneer ik de website ga bouwen. Mijn volgende stap is om van deze breakdown schets een HTML-structuur te maken en daarna met CSS de layout na te bouwen.
+ 2 dingen die ik interessant vind
+
+1. Ik vind het interessant dat je met een simpele schets al kunt bepalen hoe je HTML-structuur er ongeveer uit gaat zien.
+
+2. Ik vind het interessant dat een website uit verschillende onderdelen bestaat, zoals een header, navigatie, afbeeldingen, tekst en contentblokken.
+
+# 1 vraag die ik nog heb
+
+Hoe kan ik mijn breakdown schets het beste omzetten naar een HTML-bestand, zonder dat ik de structuur verkeerd opbouw?
 
 ![alt](url)Bronnen
 
